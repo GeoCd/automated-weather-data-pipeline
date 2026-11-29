@@ -1,0 +1,27 @@
+,Time,Temperature,Dew Point,Humidity,Wind,Wind Speed,Wind Gust,Pressure,Precip.,Condition
+0,11:40 PM,46 °F,45 °F,93 %,SE,10 mph,-,22.13 in,-,Cloudy
+1,10:40 PM,48 °F,45 °F,87 %,SSE,12 mph,-,22.15 in,-,Cloudy
+2,9:45 PM,48 °F,45 °F,87 %,SE,10 mph,-,22.13 in,-,Cloudy
+3,8:45 PM,46 °F,45 °F,93 %,SE,12 mph,-,22.15 in,-,Cloudy
+4,8:38 PM,46 °F,45 °F,93 %,SE,12 mph,-,22.15 in,-,Cloudy
+5,7:44 PM,46 °F,45 °F,93 %,SE,8 mph,-,22.15 in,-,Light Rain
+6,6:42 PM,48 °F,45 °F,87 %,SE,9 mph,-,22.14 in,-,Light Rain
+7,5:42 PM,66 °F,46 °F,49 %,SSE,12 mph,-,22.13 in,-,Light Rain
+8,4:40 PM,50 °F,46 °F,87 %,SE,10 mph,-,22.12 in,-,Light Rain
+9,3:42 PM,50 °F,46 °F,87 %,SE,7 mph,-,22.13 in,-,Light Rain
+10,2:41 PM,48 °F,46 °F,93 %,SE,5 mph,-,22.13 in,-,Light Rain
+11,1:42 PM,46 °F,45 °F,93 %,E,3 mph,-,22.15 in,-,Light Rain
+12,12:40 PM,46 °F,43 °F,87 %,S,6 mph,-,22.18 in,-,Light Rain
+13,11:43 AM,45 °F,43 °F,93 %,E,6 mph,-,22.19 in,-,Light Rain
+14,10:50 AM,43 °F,41 °F,93 %,N,3 mph,-,22.22 in,-,Light Rain
+15,10:36 AM,43 °F,41 °F,93 %,NW,5 mph,-,22.23 in,-,Light Rain
+16,9:41 AM,43 °F,41 °F,93 %,WSW,3 mph,-,22.23 in,-,Cloudy
+17,8:45 AM,43 °F,41 °F,93 %,W,5 mph,-,22.21 in,-,Light Rain
+18,7:42 AM,41 °F,41 °F,100 %,WNW,5 mph,-,22.21 in,-,Light Rain
+19,6:50 AM,41 °F,41 °F,100 %,NW,5 mph,-,22.2 in,-,Mist
+20,5:54 AM,41 °F,41 °F,100 %,WSW,6 mph,-,22.19 in,-,Cloudy
+21,4:41 AM,41 °F,39 °F,93 %,WNW,6 mph,-,22.18 in,-,Light Rain
+22,3:45 AM,41 °F,39 °F,93 %,WNW,5 mph,-,22.18 in,-,Light Rain
+23,2:40 AM,41 °F,39 °F,93 %,WNW,6 mph,-,22.16 in,-,Light Rain
+24,1:43 AM,39 °F,39 °F,100 %,W,8 mph,-,22.18 in,-,Light Rain
+25,12:49 AM,39 °F,39 °F,100 %,WSW,8 mph,-,22.18 in,-,Light Rain
