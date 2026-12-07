@@ -1,0 +1,38 @@
+,Time,Temperature,Dew Point,Humidity,Wind,Wind Speed,Wind Gust,Pressure,Precip.,Condition
+0,11:40 PM,43 °F,37 °F,81 %,N,2 mph,-,22.19 in,-,Fair
+1,10:40 PM,46 °F,39 °F,76 %,SSE,2 mph,-,22.19 in,-,Fair
+2,9:40 PM,46 °F,39 °F,76 %,N,3 mph,-,22.19 in,-,Fair
+3,8:46 PM,50 °F,41 °F,71 %,NE,5 mph,-,22.17 in,-,Fair
+4,7:42 PM,52 °F,43 °F,71 %,CALM,0 mph,-,22.15 in,-,Fair
+5,6:47 PM,54 °F,43 °F,67 %,SE,9 mph,-,22.13 in,-,Fair
+6,5:47 PM,61 °F,45 °F,55 %,SE,13 mph,-,22.11 in,-,Fair
+7,5:28 PM,64 °F,41 °F,42 %,SE,12 mph,-,22.11 in,-,Fair
+8,4:43 PM,70 °F,27 °F,20 %,W,2 mph,-,22.11 in,-,Fair
+9,3:43 PM,70 °F,32 °F,25 %,NW,7 mph,-,22.11 in,-,Fair
+10,2:45 PM,70 °F,25 °F,18 %,W,3 mph,-,22.11 in,-,Fair
+11,1:45 PM,68 °F,12 °F,12 %,SW,6 mph,-,22.13 in,-,Fair
+12,12:41 PM,66 °F,37 °F,35 %,CALM,0 mph,-,22.16 in,-,Fair
+13,11:41 AM,61 °F,43 °F,52 %,SE,7 mph,-,22.19 in,-,Fair
+14,10:56 AM,52 °F,48 °F,88 %,CALM,0 mph,-,22.2 in,-,Haze
+15,10:40 AM,46 °F,46 °F,100 %,CALM,0 mph,-,22.21 in,-,Mist
+16,10:22 AM,46 °F,46 °F,100 %,NW,2 mph,-,22.21 in,-,Mist
+17,10:13 AM,45 °F,45 °F,100 %,CALM,0 mph,-,22.21 in,-,Fog
+18,9:33 AM,45 °F,45 °F,100 %,E,5 mph,-,22.21 in,-,Fog
+19,9:15 AM,45 °F,43 °F,93 %,E,3 mph,-,22.2 in,-,Fog
+20,8:44 AM,43 °F,43 °F,100 %,NE,2 mph,-,22.19 in,-,Fog
+21,8:28 AM,41 °F,41 °F,100 %,NE,5 mph,-,22.19 in,-,Fog
+22,8:22 AM,41 °F,41 °F,100 %,NE,5 mph,-,22.18 in,-,Mist
+23,7:47 AM,41 °F,41 °F,100 %,ENE,5 mph,-,22.18 in,-,Mist
+24,7:42 AM,41 °F,39 °F,93 %,NE,5 mph,-,22.18 in,-,Fog
+25,7:22 AM,41 °F,41 °F,100 %,ENE,3 mph,-,22.17 in,-,Fog
+26,6:41 AM,41 °F,41 °F,100 %,ESE,3 mph,-,22.16 in,-,Fog
+27,6:31 AM,41 °F,41 °F,100 %,NE,3 mph,-,22.16 in,-,Fog
+28,5:57 AM,43 °F,41 °F,93 %,CALM,0 mph,-,22.16 in,-,Fog
+29,5:40 AM,43 °F,43 °F,100 %,CALM,0 mph,-,22.15 in,-,Fog
+30,5:30 AM,43 °F,43 °F,100 %,CALM,0 mph,-,22.15 in,-,Fog
+31,4:41 AM,43 °F,43 °F,100 %,CALM,0 mph,-,22.14 in,-,Fog
+32,4:13 AM,41 °F,41 °F,100 %,CALM,0 mph,-,22.14 in,-,Fog
+33,3:41 AM,41 °F,39 °F,93 %,NNE,3 mph,-,22.14 in,-,Partly Cloudy
+34,2:42 AM,41 °F,41 °F,100 %,CALM,0 mph,-,22.15 in,-,Partly Cloudy
+35,1:41 AM,43 °F,41 °F,93 %,CALM,0 mph,-,22.16 in,-,Fair
+36,12:41 AM,43 °F,43 °F,100 %,CALM,0 mph,-,22.16 in,-,Fair
