@@ -1,0 +1,30 @@
+,Time,Temperature,Dew Point,Humidity,Wind,Wind Speed,Wind Gust,Pressure,Precip.,Condition
+0,11:40 PM,48 °F,39 °F,71 %,NW,2 mph,-,22.09 in,-,Fair
+1,10:40 PM,48 °F,39 °F,71 %,SSE,3 mph,-,22.1 in,-,Fair
+2,9:40 PM,52 °F,45 °F,76 %,SSE,5 mph,-,22.1 in,-,Fair
+3,8:46 PM,55 °F,46 °F,72 %,SE,7 mph,-,22.09 in,-,Fair
+4,7:46 PM,55 °F,48 °F,77 %,SSE,9 mph,-,22.08 in,-,Fair
+5,6:43 PM,55 °F,46 °F,72 %,SE,13 mph,-,22.06 in,-,Fair
+6,5:47 PM,61 °F,45 °F,55 %,S,12 mph,-,22.05 in,-,Fair
+7,4:45 PM,66 °F,46 °F,49 %,SSE,17 mph,-,22.03 in,-,Fair
+8,3:46 PM,66 °F,46 °F,49 %,S,17 mph,-,22.03 in,-,Partly Cloudy
+9,2:44 PM,68 °F,46 °F,46 %,S,17 mph,-,22.04 in,-,Fair
+10,1:52 PM,70 °F,43 °F,38 %,ESE,8 mph,-,22.05 in,-,Fair
+11,12:48 PM,70 °F,43 °F,38 %,SE,14 mph,-,22.08 in,-,Fair
+12,11:47 AM,68 °F,37 °F,33 %,ESE,9 mph,-,22.11 in,-,Fair
+13,11:24 AM,66 °F,32 °F,28 %,SSE,7 mph,-,22.11 in,-,Fair
+14,10:46 AM,63 °F,41 °F,45 %,SSE,5 mph,-,22.13 in,-,Fair
+15,9:45 AM,57 °F,46 °F,67 %,SE,5 mph,-,22.13 in,-,Fair
+16,9:16 AM,54 °F,46 °F,77 %,NNE,3 mph,-,22.13 in,-,Fair
+17,8:44 AM,50 °F,45 °F,82 %,NE,3 mph,-,22.13 in,-,Fair
+18,8:22 AM,46 °F,46 °F,100 %,NNW,3 mph,-,22.13 in,-,Fair
+19,7:46 AM,43 °F,43 °F,100 %,CALM,0 mph,-,22.13 in,-,Fair
+20,6:53 AM,41 °F,41 °F,100 %,CALM,0 mph,-,22.12 in,-,Fair
+21,6:12 AM,41 °F,39 °F,93 %,CALM,0 mph,-,22.11 in,-,Mist
+22,5:51 AM,39 °F,37 °F,93 %,NE,5 mph,-,22.11 in,-,Mist
+23,5:35 AM,43 °F,41 °F,93 %,CALM,0 mph,-,22.11 in,-,Mist
+24,4:50 AM,43 °F,43 °F,100 %,CALM,0 mph,-,22.1 in,-,Fair
+25,3:41 AM,45 °F,45 °F,100 %,CALM,0 mph,-,22.11 in,-,Fair
+26,2:44 AM,45 °F,43 °F,93 %,CALM,0 mph,-,22.12 in,-,Fair
+27,1:42 AM,48 °F,45 °F,87 %,NW,3 mph,-,22.13 in,-,Partly Cloudy
+28,12:41 AM,46 °F,43 °F,87 %,CALM,0 mph,-,22.14 in,-,Fair
